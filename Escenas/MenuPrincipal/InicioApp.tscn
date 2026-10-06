@@ -1,0 +1,302 @@
+[gd_scene format=3 uid="uid://chyqnotoref2i"]
+
+[ext_resource type="Texture2D" uid="uid://dux3n0ns7ifv7" path="res://Resource/fondoApp.tres" id="1_v8myt"]
+[ext_resource type="Script" uid="uid://cl36w6au7rmry" path="res://Scripts/GestorMenu.cs" id="1_xnsf4"]
+[ext_resource type="Texture2D" uid="uid://btixpl4q781rr" path="res://Resource/iconoBonoloto.tres" id="2_gxxvs"]
+[ext_resource type="Texture2D" uid="uid://bvicx6ypjsyvi" path="res://Resource/iconoEuromillones.tres" id="3_yekok"]
+[ext_resource type="Texture2D" uid="uid://dayqwohi5ylej" path="res://Resource/iconoPrimitiva.tres" id="4_0ckgg"]
+[ext_resource type="Texture2D" uid="uid://b71badtq4yomb" path="res://Resource/iconoGordoPrimitiva.tres" id="5_0ckgg"]
+[ext_resource type="Texture2D" uid="uid://deueyy8jmm30" path="res://Resource/iconoQuiniela.tres" id="7_0d2v0"]
+[ext_resource type="Texture2D" uid="uid://dh1ydusdeup6m" path="res://Graficos/UI/Relleno.png" id="8_uegdu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0ckgg"]
+bg_color = Color(0.7490196, 0, 0, 1)
+corner_detail = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xnsf4"]
+bg_color = Color(0.8392157, 0, 0.10980392, 1)
+corner_detail = 10
+
+[node name="InicioApp" type="Control" unique_id=831864428 node_paths=PackedStringArray("MenuPrincipal", "MenuSorteo", "_btnBonoloto", "_txtBonoloto", "_btnPrimitiva", "_txtPrimitiva", "_btnEuromill", "_txtEuromill", "_btnGordoPrim", "_txtGPrimitiva", "_btnQuiniela", "_txtQuiniela", "_btnSeleccionar", "_btnRegresar", "_barraCarga", "_textoPorcenCarga", "_textoSorteoSeleccionado")]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1376.0
+offset_bottom = 768.0
+script = ExtResource("1_xnsf4")
+MenuPrincipal = NodePath("menuEntrada")
+MenuSorteo = NodePath("menuSorteos")
+_btnBonoloto = NodePath("menuSorteos/btnBonoloto")
+_txtBonoloto = NodePath("menuSorteos/btnBonoloto/txtBonoloto")
+_btnPrimitiva = NodePath("menuSorteos/btnPrimitiva")
+_txtPrimitiva = NodePath("menuSorteos/btnPrimitiva/txtPrimitiva")
+_btnEuromill = NodePath("menuSorteos/btnEuromillones")
+_txtEuromill = NodePath("menuSorteos/btnEuromillones/txtEuromillones")
+_btnGordoPrim = NodePath("menuSorteos/btnGordoPrimitiva")
+_txtGPrimitiva = NodePath("menuSorteos/btnGordoPrimitiva/txtGordoPrimitiva")
+_btnQuiniela = NodePath("menuSorteos/btnQuiniela")
+_txtQuiniela = NodePath("menuSorteos/btnQuiniela/txtQuiniela")
+_btnSeleccionar = NodePath("menuSorteos/btnEntrarApp")
+_btnRegresar = NodePath("menuSorteos/btnRegresarMenuPrinc")
+_barraCarga = NodePath("menuSorteos/barraCargaSorteo")
+_textoPorcenCarga = NodePath("menuSorteos/barraCargaSorteo/textoPorcentaje")
+_textoSorteoSeleccionado = NodePath("menuSorteos/textoSorteoEscogido")
+
+[node name="menuEntrada" type="Control" parent="." unique_id=1542255977]
+texture_filter = 1
+anchors_preset = 0
+offset_right = 1376.0
+offset_bottom = 768.0
+
+[node name="fondoAplicacion" type="TextureRect" parent="menuEntrada" unique_id=716163229]
+texture_filter = 1
+layout_mode = 0
+offset_right = 1376.0
+offset_bottom = 768.0
+texture = ExtResource("1_v8myt")
+stretch_mode = 6
+
+[node name="tituloApp" type="RichTextLabel" parent="menuEntrada" unique_id=540320578]
+layout_mode = 0
+offset_left = 595.0
+offset_top = 280.0
+offset_right = 850.0
+offset_bottom = 415.0
+theme_override_font_sizes/normal_font_size = 45
+bbcode_enabled = true
+text = "BONOSTAR"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="btnSalirApp" type="Button" parent="menuEntrada" unique_id=894218947]
+texture_filter = 1
+layout_mode = 0
+offset_left = 1206.0
+offset_right = 1376.0
+offset_bottom = 39.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_0ckgg")
+text = "X"
+
+[node name="btnEntrarApp" type="Button" parent="menuEntrada" unique_id=1895924571]
+texture_filter = 1
+layout_mode = 0
+offset_left = 635.0
+offset_top = 475.0
+offset_right = 805.0
+offset_bottom = 515.0
+text = "ENTRAR"
+
+[node name="copyrightApp" type="RichTextLabel" parent="menuEntrada" unique_id=1108600579]
+layout_mode = 0
+offset_left = 793.0
+offset_top = 680.0
+offset_right = 1548.0
+offset_bottom = 815.0
+theme_override_font_sizes/normal_font_size = 25
+bbcode_enabled = true
+text = "©2022, 2026 @MonshouNoMarth"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="menuSorteos" type="Control" parent="." unique_id=27297939]
+visible = false
+texture_filter = 1
+anchors_preset = 0
+offset_right = 1376.0
+offset_bottom = 768.0
+
+[node name="fondoAplicacion" type="TextureRect" parent="menuSorteos" unique_id=802151499]
+texture_filter = 1
+layout_mode = 0
+offset_right = 1376.0
+offset_bottom = 768.0
+texture = ExtResource("1_v8myt")
+stretch_mode = 6
+
+[node name="textoEscoge" type="RichTextLabel" parent="menuSorteos" unique_id=774474670]
+layout_mode = 0
+offset_left = 244.0
+offset_top = 82.0
+offset_right = 1168.0
+offset_bottom = 217.0
+theme_override_font_sizes/normal_font_size = 45
+bbcode_enabled = true
+text = "Escoge un sorteo y pulsa en SELECCIONAR"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="btnRegresarMenuPrinc" type="Button" parent="menuSorteos" unique_id=1965062977]
+texture_filter = 1
+layout_mode = 0
+offset_left = 1180.0
+offset_right = 1375.0
+offset_bottom = 55.0
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_xnsf4")
+text = "REGRESAR"
+
+[node name="btnEntrarApp" type="Button" parent="menuSorteos" unique_id=1048318031]
+texture_filter = 1
+layout_mode = 0
+offset_left = 615.0
+offset_top = 664.0
+offset_right = 785.0
+offset_bottom = 704.0
+text = "SELECCIONAR"
+
+[node name="btnBonoloto" type="Button" parent="menuSorteos" unique_id=799020092]
+texture_filter = 1
+layout_mode = 0
+offset_left = 95.0
+offset_top = 230.0
+offset_right = 577.0
+offset_bottom = 712.0
+scale = Vector2(0.45, 0.45)
+theme_override_icons/icon = ExtResource("2_gxxvs")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="txtBonoloto" type="Label" parent="menuSorteos/btnBonoloto" unique_id=637265166]
+layout_mode = 0
+offset_left = 46.666668
+offset_top = 502.22223
+offset_right = 437.77777
+offset_bottom = 557.2222
+theme_override_font_sizes/font_size = 40
+text = "BONOLOTO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="btnPrimitiva" type="Button" parent="menuSorteos" unique_id=1028251263]
+texture_filter = 1
+layout_mode = 0
+offset_left = 345.0
+offset_top = 230.0
+offset_right = 827.0
+offset_bottom = 712.0
+scale = Vector2(0.45, 0.45)
+theme_override_icons/icon = ExtResource("4_0ckgg")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="txtPrimitiva" type="Label" parent="menuSorteos/btnPrimitiva" unique_id=1290346499]
+layout_mode = 0
+offset_left = 46.666668
+offset_top = 502.22223
+offset_right = 437.77777
+offset_bottom = 557.2222
+theme_override_font_sizes/font_size = 40
+text = "PRIMITIVA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="btnEuromillones" type="Button" parent="menuSorteos" unique_id=1693944885]
+texture_filter = 1
+layout_mode = 0
+offset_left = 595.0
+offset_top = 230.0
+offset_right = 1077.0
+offset_bottom = 712.0
+scale = Vector2(0.45, 0.45)
+theme_override_icons/icon = ExtResource("3_yekok")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="txtEuromillones" type="Label" parent="menuSorteos/btnEuromillones" unique_id=533115263]
+layout_mode = 0
+offset_left = 46.666668
+offset_top = 502.22223
+offset_right = 437.77777
+offset_bottom = 557.2222
+theme_override_font_sizes/font_size = 40
+text = "EUROMILLONES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="btnGordoPrimitiva" type="Button" parent="menuSorteos" unique_id=2120048150]
+texture_filter = 1
+layout_mode = 0
+offset_left = 845.0
+offset_top = 230.0
+offset_right = 1327.0
+offset_bottom = 712.0
+scale = Vector2(0.45, 0.45)
+theme_override_icons/icon = ExtResource("5_0ckgg")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="txtGordoPrimitiva" type="Label" parent="menuSorteos/btnGordoPrimitiva" unique_id=450725069]
+layout_mode = 0
+offset_left = 46.666668
+offset_top = 502.22223
+offset_right = 437.77777
+offset_bottom = 557.2222
+theme_override_font_sizes/font_size = 40
+text = "GORDO PRIMITIVA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="btnQuiniela" type="Button" parent="menuSorteos" unique_id=820000826]
+texture_filter = 1
+layout_mode = 0
+offset_left = 1095.0
+offset_top = 230.0
+offset_right = 1577.0
+offset_bottom = 712.0
+scale = Vector2(0.45, 0.45)
+theme_override_icons/icon = ExtResource("7_0d2v0")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="txtQuiniela" type="Label" parent="menuSorteos/btnQuiniela" unique_id=1834054565]
+layout_mode = 0
+offset_left = 46.666668
+offset_top = 502.22223
+offset_right = 437.77777
+offset_bottom = 557.2222
+theme_override_font_sizes/font_size = 40
+text = "LA QUINIELA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="textoSorteoEscogido" type="RichTextLabel" parent="menuSorteos" unique_id=624434340]
+visible = false
+layout_mode = 0
+offset_left = 244.0
+offset_top = 454.0
+offset_right = 1168.0
+offset_bottom = 589.0
+theme_override_font_sizes/normal_font_size = 25
+bbcode_enabled = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="barraCargaSorteo" type="TextureProgressBar" parent="menuSorteos" unique_id=980408874]
+visible = false
+layout_mode = 0
+offset_top = 560.0
+offset_right = 1376.0
+offset_bottom = 575.0
+step = 0.0
+nine_patch_stretch = true
+texture_progress = ExtResource("8_uegdu")
+
+[node name="textoPorcentaje" type="RichTextLabel" parent="menuSorteos/barraCargaSorteo" unique_id=833128645]
+layout_mode = 0
+offset_left = 244.0
+offset_top = -14.0
+offset_right = 1168.0
+offset_bottom = 121.0
+theme_override_font_sizes/normal_font_size = 25
+bbcode_enabled = true
+text = "0%"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="menuEntrada/btnSalirApp" to="." method="SalirAplicacion"]
+[connection signal="pressed" from="menuEntrada/btnEntrarApp" to="." method="EntrarAplicacion"]

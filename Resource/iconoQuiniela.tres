@@ -1,0 +1,6 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://deueyy8jmm30"]
+
+[ext_resource type="Texture2D" uid="uid://j1qxlnlmnbek" path="res://Graficos/iconos_sorteos/icono_quiniela.png" id="1_jl674"]
+
+[resource]
+atlas = ExtResource("1_jl674")
