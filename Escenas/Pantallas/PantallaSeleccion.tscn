@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/UI/PantallaSeleccion.cs" id="1_script"]
+
+[node name="PantallaSeleccion" type="Control" node_paths=PackedStringArray("_btnVolver", "_areaTarjetas", "_filaTarjetas")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_script")
+_btnVolver = NodePath("Margen/Capas/BarraSuperior/BtnVolver")
+_areaTarjetas = NodePath("Margen/Capas/AreaTarjetas")
+_filaTarjetas = NodePath("Margen/Capas/AreaTarjetas/Centro/FilaTarjetas")
+
+[node name="Margen" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 24
+
+[node name="Capas" type="VBoxContainer" parent="Margen"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 24
+
+[node name="BarraSuperior" type="HBoxContainer" parent="Margen/Capas"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="BtnVolver" type="Button" parent="Margen/Capas/BarraSuperior"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+theme_type_variation = &"BotonPlano"
+text = "‹  Volver"
+
+[node name="Titulo" type="Label" parent="Margen/Capas/BarraSuperior"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"Titulo"
+text = "Elige un sorteo"
+vertical_alignment = 1
+
+[node name="AreaTarjetas" type="Control" parent="Margen/Capas"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Centro" type="CenterContainer" parent="Margen/Capas/AreaTarjetas"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="FilaTarjetas" type="HBoxContainer" parent="Margen/Capas/AreaTarjetas/Centro"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Ayuda" type="Label" parent="Margen/Capas"]
+layout_mode = 2
+theme_type_variation = &"Subtitulo"
+text = "Toca un sorteo para empezar a generar combinaciones"
+horizontal_alignment = 1

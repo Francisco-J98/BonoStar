@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/UI/App.cs" id="1_script"]
+[ext_resource type="PackedScene" path="res://Escenas/Pantallas/PantallaInicio.tscn" id="2_inicio"]
+[ext_resource type="PackedScene" path="res://Escenas/Pantallas/PantallaSeleccion.tscn" id="3_seleccion"]
+[ext_resource type="PackedScene" path="res://Escenas/Pantallas/PantallaSorteo.tscn" id="4_sorteo"]
+
+[node name="App" type="Control" node_paths=PackedStringArray("_inicio", "_seleccion", "_sorteo")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_script")
+_inicio = NodePath("Inicio")
+_seleccion = NodePath("Seleccion")
+_sorteo = NodePath("Sorteo")
+
+[node name="Fondo" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_type_variation = &"Fondo"
+
+[node name="Inicio" parent="." instance=ExtResource("2_inicio")]
+layout_mode = 1
+
+[node name="Seleccion" parent="." instance=ExtResource("3_seleccion")]
+visible = false
+layout_mode = 1
+
+[node name="Sorteo" parent="." instance=ExtResource("4_sorteo")]
+visible = false
+layout_mode = 1

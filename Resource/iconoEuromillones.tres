@@ -1,6 +1,0 @@
-[gd_resource type="AtlasTexture" format=3 uid="uid://bvicx6ypjsyvi"]
-
-[ext_resource type="Texture2D" uid="uid://dnh67d2t1qdx8" path="res://Graficos/iconos_sorteos/icono_euromillones.png" id="1_33v1p"]
-
-[resource]
-atlas = ExtResource("1_33v1p")

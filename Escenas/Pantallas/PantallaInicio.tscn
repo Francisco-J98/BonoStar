@@ -1,0 +1,91 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/UI/PantallaInicio.cs" id="1_script"]
+[ext_resource type="Texture2D" path="res://Graficos/iconos_sorteos/icono_Bonostar.png" id="2_logo"]
+
+[node name="PantallaInicio" type="Control" node_paths=PackedStringArray("_btnEmpezar", "_btnSalir")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_script")
+_btnEmpezar = NodePath("Margen/Capas/Centro/Columna/BtnEmpezar")
+_btnSalir = NodePath("Margen/Capas/Superior/BtnSalir")
+
+[node name="Margen" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 24
+
+[node name="Capas" type="VBoxContainer" parent="Margen"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Superior" type="HBoxContainer" parent="Margen/Capas"]
+layout_mode = 2
+alignment = 2
+
+[node name="BtnSalir" type="Button" parent="Margen/Capas/Superior"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+theme_type_variation = &"BotonPlano"
+text = "Salir"
+
+[node name="Centro" type="CenterContainer" parent="Margen/Capas"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Columna" type="VBoxContainer" parent="Margen/Capas/Centro"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Logo" type="TextureRect" parent="Margen/Capas/Centro/Columna"]
+texture_filter = 4
+custom_minimum_size = Vector2(176, 176)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("2_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Titulo" type="Label" parent="Margen/Capas/Centro/Columna"]
+layout_mode = 2
+theme_type_variation = &"TituloGrande"
+text = "Bonostar"
+horizontal_alignment = 1
+
+[node name="Subtitulo" type="Label" parent="Margen/Capas/Centro/Columna"]
+layout_mode = 2
+theme_type_variation = &"Subtitulo"
+text = "Generador de combinaciones para loterías"
+horizontal_alignment = 1
+
+[node name="Espacio" type="Control" parent="Margen/Capas/Centro/Columna"]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="BtnEmpezar" type="Button" parent="Margen/Capas/Centro/Columna"]
+custom_minimum_size = Vector2(280, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"BotonPrimario"
+text = "Empezar"
+
+[node name="Pie" type="Label" parent="Margen/Capas"]
+layout_mode = 2
+theme_type_variation = &"Seccion"
+text = "© 2022, 2026 @MonshouNoMarth"
+horizontal_alignment = 2

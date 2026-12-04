@@ -1,6 +1,0 @@
-[gd_resource type="AtlasTexture" format=3 uid="uid://cwcao70184p6t"]
-
-[ext_resource type="Texture2D" uid="uid://cr1jshlxlb6r0" path="res://Graficos/UI/FondoPantalla.png" id="1_nixyk"]
-
-[resource]
-atlas = ExtResource("1_nixyk")

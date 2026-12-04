@@ -1,0 +1,135 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/UI/PantallaSorteo.cs" id="1_script"]
+
+[node name="PantallaSorteo" type="Control" node_paths=PackedStringArray("_btnVolver", "_icono", "_titulo", "_areaTablero", "_descripcion", "_resumen", "_btnGenerar", "_historial", "_btnCopiar", "_btnLimpiar")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_script")
+_btnVolver = NodePath("Margen/Columnas/Principal/BarraSuperior/BtnVolver")
+_icono = NodePath("Margen/Columnas/Principal/BarraSuperior/Icono")
+_titulo = NodePath("Margen/Columnas/Principal/BarraSuperior/Titulo")
+_areaTablero = NodePath("Margen/Columnas/Principal/AreaTablero")
+_descripcion = NodePath("Margen/Columnas/Lateral/Contenido/Descripcion")
+_resumen = NodePath("Margen/Columnas/Lateral/Contenido/Resumen")
+_btnGenerar = NodePath("Margen/Columnas/Lateral/Contenido/BtnGenerar")
+_historial = NodePath("Margen/Columnas/Lateral/Contenido/Historial")
+_btnCopiar = NodePath("Margen/Columnas/Lateral/Contenido/Acciones/BtnCopiar")
+_btnLimpiar = NodePath("Margen/Columnas/Lateral/Contenido/Acciones/BtnLimpiar")
+
+[node name="Margen" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 24
+
+[node name="Columnas" type="HBoxContainer" parent="Margen"]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Principal" type="VBoxContainer" parent="Margen/Columnas"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 24
+
+[node name="BarraSuperior" type="HBoxContainer" parent="Margen/Columnas/Principal"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="BtnVolver" type="Button" parent="Margen/Columnas/Principal/BarraSuperior"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+theme_type_variation = &"BotonPlano"
+text = "‹  Volver"
+
+[node name="Icono" type="TextureRect" parent="Margen/Columnas/Principal/BarraSuperior"]
+texture_filter = 4
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Titulo" type="Label" parent="Margen/Columnas/Principal/BarraSuperior"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"Titulo"
+text = "Sorteo"
+vertical_alignment = 1
+
+[node name="AreaTablero" type="Control" parent="Margen/Columnas/Principal"]
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Lateral" type="PanelContainer" parent="Margen/Columnas"]
+custom_minimum_size = Vector2(380, 0)
+layout_mode = 2
+theme_type_variation = &"Superficie"
+
+[node name="Contenido" type="VBoxContainer" parent="Margen/Columnas/Lateral"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Descripcion" type="Label" parent="Margen/Columnas/Lateral/Contenido"]
+layout_mode = 2
+theme_type_variation = &"Subtitulo"
+text = "Descripción del sorteo"
+autowrap_mode = 3
+
+[node name="EtiquetaUltima" type="Label" parent="Margen/Columnas/Lateral/Contenido"]
+layout_mode = 2
+theme_type_variation = &"Seccion"
+text = "ÚLTIMA COMBINACIÓN"
+
+[node name="Resumen" type="Label" parent="Margen/Columnas/Lateral/Contenido"]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+theme_type_variation = &"Resumen"
+text = "Pulsa Generar para empezar."
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="BtnGenerar" type="Button" parent="Margen/Columnas/Lateral/Contenido"]
+custom_minimum_size = Vector2(0, 68)
+layout_mode = 2
+theme_type_variation = &"BotonPrimario"
+text = "Generar"
+
+[node name="EtiquetaHistorial" type="Label" parent="Margen/Columnas/Lateral/Contenido"]
+layout_mode = 2
+theme_type_variation = &"Seccion"
+text = "HISTORIAL"
+
+[node name="Historial" type="ItemList" parent="Margen/Columnas/Lateral/Contenido"]
+layout_mode = 2
+size_flags_vertical = 3
+text_overrun_behavior = 0
+
+[node name="Acciones" type="HBoxContainer" parent="Margen/Columnas/Lateral/Contenido"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BtnCopiar" type="Button" parent="Margen/Columnas/Lateral/Contenido/Acciones"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Copiar"
+
+[node name="BtnLimpiar" type="Button" parent="Margen/Columnas/Lateral/Contenido/Acciones"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Limpiar"
